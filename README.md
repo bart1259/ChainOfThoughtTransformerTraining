@@ -24,5 +24,5 @@ uv run --env-file .hyperparameters -- python ./model/train.py
 uv run --env-file .hyperparameters -- python ./model/evals.py
 
 # If on a SLURM cluster:
-sbatch -G 1 --time=72:00:00 train.sh 
+sbatch -G 1 --time=72:00:00 train.sh .hyperparameters
 ```
