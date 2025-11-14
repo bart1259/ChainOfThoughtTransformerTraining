@@ -1,0 +1,11 @@
+out
+*.txt
+*.json
+__pycache__/
+.ipynb_checkpoints/
+.env
+.venv
+*.out
+
+model/train.py
+model/evals.py
