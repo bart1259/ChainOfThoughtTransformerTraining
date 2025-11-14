@@ -1,4 +1,4 @@
-# Chain of Thought (CoT) Transformers
+# Chain of Thought (CoT) Transformer Training
 
 This repo contains the code used to train a chain of thought transformer model on synthetic integer arithmetic tasks.
 
